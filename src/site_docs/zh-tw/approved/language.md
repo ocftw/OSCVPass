@@ -3,8 +3,8 @@ title: 語言
 ---
 # 語言
 
+- [shudu](https://github.com/jackkuo-tw/shudu), jackkuo-tw, _Shudu 為一個開源文字處理平台，目的是讓閱讀者能夠舒服的閱讀、編寫文案。_ (:star: 30, :octicons-repo-forked-24: 3, :date: **2026-12-05**, :material-license: AGPL-3.0)
 - [voidful](https://github.com/voidful), voidful, _👩‍🎓PhD@NTU Speech Lab. Formerly, Microsoft Research Intern._ (:material-account-group: 532, :octicons-repo-24: 229, :date: **2026-11-22**)
-- [shudu](https://github.com/jackkuo-tw/shudu), jackkuo-tw, _Shudu 為一個開源文字處理平台，目的是讓閱讀者能夠舒服的閱讀、編寫文案。_ (:star: 30, :octicons-repo-forked-24: 3, :date: **2026-11-10**, :material-license: AGPL-3.0)
 - [wlchewing](https://github.com/xdavidwu/wlchewing), xdavidwu, _Wayland Chinese zhuyin input method with libchewing_ (:star: 15, :octicons-repo-forked-24: 1, :date: 2025-08-30, :material-license: MIT)
 - [hime](https://github.com/hime-ime/hime), hime-ime, _HIME Input Method Editor_ (:star: 272, :octicons-repo-forked-24: 54, :date: 2023-12-21)
 - [zdict](https://github.com/zdict/zdict), zdict, _The last online dictionary CLI framework you need._ (:star: 630, :octicons-repo-forked-24: 48, :date: 2023-06-24, :material-license: GPL-3.0)
