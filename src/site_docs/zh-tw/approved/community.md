@@ -3,8 +3,8 @@ title: 社群貢獻
 ---
 # 社群貢獻
 
-- [openmaptiles](https://github.com/openmaptiles/openmaptiles/releases/tag/v3.10), pham, _OpenMapTiles Vector Tile Schema Implementation_ (:star: 3256, :octicons-repo-forked-24: 685, :date: **2026-12-04**)
-- [rumors-line-bot](https://github.com/cofacts/rumors-line-bot/pulls?q=+is%3Apr+author%3Anonumpa+), nonumpa, _Line bot that checks if a message contains internet rumor._ (:star: 80, :octicons-repo-forked-24: 23, :date: **2026-11-27**, :material-license: MIT)
+- [openmaptiles](https://github.com/openmaptiles/openmaptiles/releases/tag/v3.10), pham, _OpenMapTiles Vector Tile Schema Implementation_ (:star: 3263, :octicons-repo-forked-24: 686, :date: **2026-12-12**)
+- [rumors-line-bot](https://github.com/cofacts/rumors-line-bot/pulls?q=+is%3Apr+author%3Anonumpa+), nonumpa, _Line bot that checks if a message contains internet rumor._ (:star: 81, :octicons-repo-forked-24: 23, :date: **2026-11-27**, :material-license: MIT)
 - [pycontw-postevent-report-generator](https://github.com/pycontw/pycontw-postevent-report-generator/commits?author=tai271828), tai271828, _Generate post-event report of PyCon Taiwan_ (:star: 2, :octicons-repo-forked-24: 7, :date: **2026-11-27**, :material-license: BSD-3-Clause)
 - [Cofacts](https://github.com/cofacts/), MrOrz/比鄰, _An experimental platform that puts collaborative fact-checking to test. In the real world, in Taiwan._ (:material-account-group: 101, :octicons-repo-24: 33, :date: **2026-11-24**)
 - [cofacts](https://github.com/cofacts), Zoe, _An experimental platform that puts collaborative fact-checking to test. In the real world, in Taiwan._ (:material-account-group: 101, :octicons-repo-24: 33, :date: **2026-11-24**)
@@ -15,7 +15,7 @@ title: 社群貢獻
 - [pycon.tw](https://github.com/pycontw/pycon.tw), james, _PyCon TW Proposal System & Backend Server_ (:star: 101, :octicons-repo-forked-24: 116, :date: **2026-08-25**, :material-license: MIT)
 - [PyCon Taiwan 2020](https://github.com/pycontw/pycon.tw/pulls?q=is%3Apr+author%3ASirius207+is%3Aclosed), pochun, _PyCon TW Proposal System & Backend Server_ (:star: 101, :octicons-repo-forked-24: 116, :date: **2026-08-25**, :material-license: MIT)
 - [g0v summit 2020 主網站 + 徵件網站](https://github.com/g0v/summit2020/), ddio, _g0v Summit 2020 Website_ (:star: 5, :octicons-repo-forked-24: 6, :date: 2025-10-10, :material-license: MIT)
-- [etcdadm](https://github.com/kubernetes-sigs/etcdadm/pull/238), genekuo, _[EOL] etcdadm is a command-line tool for operating an etcd cluster_ (:star: 742, :octicons-repo-forked-24: 128, :date: 2024-04-29, :material-license: Apache-2.0)
+- [etcdadm](https://github.com/kubernetes-sigs/etcdadm/pull/238), genekuo, _[EOL] etcdadm is a command-line tool for operating an etcd cluster_ (:star: 741, :octicons-repo-forked-24: 128, :date: 2024-04-29, :material-license: Apache-2.0)
 - [COSCUP 2019 文件大全](https://github.com/catcatcatcat/COSCUP_program_templates/tree/master/COSCUP19), 四貓, _For COSCUP program staff as reference_ (:star: 3, :octicons-repo-forked-24: 6, :date: 2023-11-04)
 - [Gophercon TW 2020 官網](https://github.com/golangtw/gophercon2020), Yun Chen, _Website for Gopher Conference 2020_ (:star: 19, :octicons-repo-forked-24: 18, :date: 2022-12-12, :material-license: MIT)
 - [ArticleParser](https://github.com/disinfoRG/ArticleParser/commits?author=pm5), pm5, _參與 ZeroScrapper 與 ArticleParser 的程式開發_ (:star: 2, :octicons-repo-forked-24: 3, :date: 2022-12-08, :material-license: MIT)
